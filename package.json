@@ -1,0 +1,12 @@
+{
+  "name": "cmps4131-lab01-setup",
+  "version": "1.0.0",
+  "description": "Lab 01 setup",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo 'Hello from Docker!'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
